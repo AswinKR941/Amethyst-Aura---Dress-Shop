@@ -67,3 +67,100 @@ body {
 .link:hover {
     color: #c86d51;
 }
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 5%;
+}
+
+.heroText {
+    flex: 1;
+    animation: FadeIn 1s ease-in;
+}
+
+.heroTitle {
+    font-size: 52px;
+    margin-bottom: 22px;
+    line-height: 1.2;
+}
+
+.heroPara {
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.heroButton {
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.heroButton:hover {
+    background-color: #c86d51;
+    transform: scale(1.05);
+}
+
+.heroImage {
+    flex: 1;
+}
+
+.dressImage {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+/* Categories Section */
+.categories {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.categoryHead {
+    margin-bottom: 10px;
+}
+
+.categoryContainer {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.catCard {
+    background-color: white;
+    width: 240px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.catCard:hover {
+    transform: translateY(-8px);
+}
+
+.catImg {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 12px;
+}
+
+.catName {
+    margin-top: 15px;
+    font-size: 16px;
+}
